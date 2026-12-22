@@ -2,6 +2,8 @@
 
 **E-commerce de moda feminina · Brasília, DF**
 
+[Visitar a loja](https://nova-re-brasilia.netlify.app/) · [Explorar o catálogo](https://nova-re-brasilia.netlify.app/catalogo)
+
 Um único estoque atende ao site e às vendas registradas pela equipe. A loja pode exibir referências da coleção antes da chegada das peças, sem gerar saldo nem receita fictícia.
 
 ![Catálogo da Nova Rê](imagens/catalogo.jpg)
